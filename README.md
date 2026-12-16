@@ -21,6 +21,21 @@ Consistent PvE and PvP keybind layouts and macros for all 13 World of Warcraft c
 
 </details>
 
+<details>
+<summary>Macro workbook excerpts: PvE and PvP interrupts and poisons</summary>
+
+![Rogue PvE macro cells showing the full Kick PvE focus sequence, LP PvE poison sequence, and Meld macro](Docs/Images/Macros-PvE.png)
+
+*PvE: `Rogue!A14:B16` from [Nem Macros - PvE.xlsx](Nem%20Macros%20-%20PvE.xlsx). Kick PvE checks a living hostile focus before its target-switching sequence. LP PvE and Meld show the adjacent poison and stealth entries. [Open at full size](Docs/Images/Macros-PvE.png).*
+
+![Rogue PvP macro cells showing Shift-focus Kick, the alternate Kick PvE sequence, and separate LP PvE and LP PvP poison sequences](Docs/Images/Macros-PvP.png)
+
+*PvP: `Rogue!A16:B19` from [Nem Macros - PvP.xlsx](Nem%20Macros%20-%20PvP.xlsx). Kick uses Shift for a hostile focus. The adjacent rows include the PvE alternative and separate lethal-poison sequences for each mode. [Open at full size](Docs/Images/Macros-PvP.png).*
+
+*Rendered from the published cells with the workbook's dark header, Rogue-yellow rule, alternating fills, and monospace macro text. The worksheet title is repeated above each excerpt. Text is unchanged, with widths and row heights adjusted for readability. Copy macros from column B in the workbooks to preserve command line breaks.*
+
+</details>
+
 ## Download and install
 
 These files are spreadsheet references for World of Warcraft Retail **12.1.7**, not an in-game addon or auto-installer. Download all four workbooks together from the [latest GitHub release](https://github.com/Nemreaper/Nem-WoW-Keybinds/releases/latest), or click any individual file below and select **Download raw file** (top right).
