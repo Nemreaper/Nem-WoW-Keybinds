@@ -6,8 +6,8 @@ Free PvE and PvP keybind layouts and macros for every class and spec in World of
 
 | File | What it is |
 |---|---|
-| [Nem Keybinds - PvE.xlsx](Nem%20Keybinds%20-%20PvE.xlsx) | Dungeon and raid layouts for all 40 specs, with a Binds overview and 111 quick-reference macro entries. |
-| [Nem Macros - PvE.xlsx](Nem%20Macros%20-%20PvE.xlsx) | Full PvE macro collection with 438 entries across 13 class tabs and Shared Macros. |
+| [Nem Keybinds - PvE.xlsx](Nem%20Keybinds%20-%20PvE.xlsx) | Dungeon and raid layouts for all 40 specs, with a Binds overview and 114 quick-reference macro entries. |
+| [Nem Macros - PvE.xlsx](Nem%20Macros%20-%20PvE.xlsx) | Full PvE macro collection with 441 entries across 13 class tabs and Shared Macros. |
 | [Nem Keybinds - PvP.xlsx](Nem%20Keybinds%20-%20PvP.xlsx) | PvP layouts for all 40 specs, with a Binds overview and 29 quick-reference macro entries. |
 | [Nem Macros - PvP.xlsx](Nem%20Macros%20-%20PvP.xlsx) | Full PvP macro collection with 524 entries across 13 class tabs and Shared Macros. |
 
