@@ -1,6 +1,26 @@
 # Nem WoW Keybinds
 
-Free PvE and PvP keybind layouts and macros for every class and spec in World of Warcraft Retail (patch 12.1.7).
+Find a consistent keybind layout and matching macros for your WoW class, in PvE or PvP.
+
+[Download PvE keybinds](https://raw.githubusercontent.com/Nemreaper/Nem-WoW-Keybinds/main/Nem%20Keybinds%20-%20PvE.xlsx) · [Download PvP keybinds](https://raw.githubusercontent.com/Nemreaper/Nem-WoW-Keybinds/main/Nem%20Keybinds%20-%20PvP.xlsx)
+
+![Rogue PvE worksheet excerpt showing base and Shift keys for Assassination, Outlaw and Subtlety](Docs/Images/Keybinds-PvE.png)
+
+*PvE: the Rogue rotation and burst section, rendered from `Rogue!A1:F18` in the public PvE keybind workbook. [Open at full size](Docs/Images/Keybinds-PvE.png).*
+
+![Rogue PvP worksheet excerpt showing the corresponding base and Shift keybind layout](Docs/Images/Keybinds-PvP.png)
+
+*PvP: the same worksheet range in the PvP workbook. These are readable excerpts of the published cells, not screenshots of an in-game addon. [Open at full size](Docs/Images/Keybinds-PvP.png).*
+
+## Start here
+
+1. Choose **PvE** for dungeon and raid layouts, or **PvP** for player-versus-player layouts.
+2. Open the `.xlsx` in Excel or a compatible spreadsheet viewer. Read **Binds**, then open your class tab and find your spec column.
+3. Set the keys in WoW. For a macro, open the matching **Nem Macros** workbook, find the class tab and copy the body from column B into WoW's macro editor.
+
+**Keybinds** explain what goes on each key. **Macros** contain the commands you can assign to those keys. The keybind workbook includes quick references, while the separate macro workbook contains the full collection. These files are references, not an automatic installer.
+
+The published layouts target WoW Retail **12.1.7**, covering 13 classes and 40 specs. Check the testing status below and adapt items, racials and trinkets to your character.
 
 ## Files
 
