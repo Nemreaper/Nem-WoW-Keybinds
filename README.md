@@ -4,6 +4,13 @@ Consistent PvE and PvP keybind layouts and macros for all 13 World of Warcraft c
 
 [Download PvE keybinds](https://raw.githubusercontent.com/Nemreaper/Nem-WoW-Keybinds/main/Nem%20Keybinds%20-%20PvE.xlsx) · [Download PvP keybinds](https://raw.githubusercontent.com/Nemreaper/Nem-WoW-Keybinds/main/Nem%20Keybinds%20-%20PvP.xlsx) · [Nem's Nexus Discord](https://discord.gg/jCp23AmQ6P)
 
+![Nem WoW Keybinds cover showing the PvE and PvP keybind workbooks](images/cover.png)
+
+*Branded overview of the PvE and PvP keybind workbooks. The worksheet excerpts below are rendered from the published cells.*
+
+<details>
+<summary>Worksheet excerpts</summary>
+
 ![Rogue PvE worksheet excerpt showing base and Shift keys for Assassination, Outlaw and Subtlety](Docs/Images/Keybinds-PvE.png)
 
 *PvE: the Rogue rotation and burst section, rendered from `Rogue!A1:F18` in the public PvE keybind workbook. [Open at full size](Docs/Images/Keybinds-PvE.png).*
@@ -11,6 +18,8 @@ Consistent PvE and PvP keybind layouts and macros for all 13 World of Warcraft c
 ![Rogue PvP worksheet excerpt showing the corresponding base and Shift keybind layout](Docs/Images/Keybinds-PvP.png)
 
 *PvP: the same worksheet range in the PvP workbook. These are readable excerpts of the published cells, not screenshots of an in-game addon. [Open at full size](Docs/Images/Keybinds-PvP.png).*
+
+</details>
 
 ## Download and install
 
