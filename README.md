@@ -6,15 +6,16 @@ Free PvE and PvP keybind layouts and macros for every class and spec in World of
 
 | File | What it is |
 |---|---|
-| [Nem Keybinds - PvE.xlsx](Nem%20Keybinds%20-%20PvE.xlsx) | Dungeon and raid layouts for all 40 specs. The PvE Macros tab includes 111 entries for interrupts, crowd control, cooldowns and utility. |
-| `Nem Keybinds - PvP.xlsx` | One keybind layout per class, 13 classes and 40 specs, on one shared template. The same key does the same job on every class: interrupt, crowd control, defensives, trinket, and focus versions on Shift. |
-| `Nem Macros - PvP.xlsx` | The PvP macro set for each class. Every macro is under 255 characters and uses `[known:]` guards, so one macro works across specs. |
+| [Nem Keybinds - PvE.xlsx](Nem%20Keybinds%20-%20PvE.xlsx) | Dungeon and raid layouts for all 40 specs, with a Binds overview and 111 quick-reference macro entries. |
+| [Nem Macros - PvE.xlsx](Nem%20Macros%20-%20PvE.xlsx) | Full PvE macro collection with 438 entries across 13 class tabs and Shared Macros. |
+| [Nem Keybinds - PvP.xlsx](Nem%20Keybinds%20-%20PvP.xlsx) | PvP layouts for all 40 specs, with a Binds overview and 29 quick-reference macro entries. |
+| [Nem Macros - PvP.xlsx](Nem%20Macros%20-%20PvP.xlsx) | Full PvP macro collection with 524 entries across 13 class tabs and Shared Macros. |
 
 Click a file, then **Download raw file** (the download icon at the top right).
 
 ## Using the PvE layout
 
-Start with your class tab. The dark row shows the base key and the lighter row below shows Shift. The Binds tab explains the shared roles. Filter PvE Macros by class and check the spec column before copying a macro.
+Start with your class tab. The dark row shows the base key and the lighter row below shows Shift. The Binds tab explains the shared roles. Filter the PvE Macros tab by class for quick reference. For the full collection, open Nem Macros - PvE.xlsx, check the class tab and Shared Macros, and copy the macro body from column B.
 
 F10 through F12 hold a health potion, combat potion and flask. Shift uses the same keys for Emergency Soul Link, weapon oil and food. Replace the sample items, racial and Ctrl+T trinket with your own.
 
