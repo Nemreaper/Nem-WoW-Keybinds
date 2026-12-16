@@ -2,7 +2,7 @@
 
 Consistent PvE and PvP keybind layouts and macros for all 13 World of Warcraft classes and 40 specs (Retail 12.1.7).
 
-[Download PvE keybinds](https://raw.githubusercontent.com/Nemreaper/Nem-WoW-Keybinds/main/Nem%20Keybinds%20-%20PvE.xlsx) · [Download PvP keybinds](https://raw.githubusercontent.com/Nemreaper/Nem-WoW-Keybinds/main/Nem%20Keybinds%20-%20PvP.xlsx) · [Nem's Nexus Discord](https://discord.gg/jCp23AmQ6P)
+[Download all workbooks (ZIP)](https://github.com/Nemreaper/Nem-WoW-Keybinds/releases/latest) · [Download PvE keybinds](https://raw.githubusercontent.com/Nemreaper/Nem-WoW-Keybinds/main/Nem%20Keybinds%20-%20PvE.xlsx) · [Download PvP keybinds](https://raw.githubusercontent.com/Nemreaper/Nem-WoW-Keybinds/main/Nem%20Keybinds%20-%20PvP.xlsx) · [Nem's Nexus Discord](https://discord.gg/jCp23AmQ6P)
 
 ![Nem WoW Keybinds cover showing the PvE and PvP keybind workbooks](images/cover.png)
 
@@ -23,7 +23,7 @@ Consistent PvE and PvP keybind layouts and macros for all 13 World of Warcraft c
 
 ## Download and install
 
-These files are spreadsheet references for World of Warcraft Retail **12.1.7**, not an in-game addon or auto-installer. Click any file below and select **Download raw file** (top right), or use the direct links above.
+These files are spreadsheet references for World of Warcraft Retail **12.1.7**, not an in-game addon or auto-installer. Download all four workbooks together from the [latest GitHub release](https://github.com/Nemreaper/Nem-WoW-Keybinds/releases/latest), or click any individual file below and select **Download raw file** (top right).
 
 | File | Contents |
 |---|---|
@@ -58,4 +58,3 @@ These files are spreadsheet references for World of Warcraft Retail **12.1.7**, 
 
 **Editor Themes & Orca Plugins:**
 - [Nem Obsidian for Orca](https://github.com/Nemreaper/Nem-Obsidian-Orca) · [Nem Obsidian for VS Code](https://github.com/Nemreaper/Nem-Obsidian-VSCode) · [Nem Voice for Orca](https://github.com/Nemreaper/Nem-Orca-Voice-Plugin)
-
