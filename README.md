@@ -42,10 +42,10 @@ These files are spreadsheet references for World of Warcraft Retail **12.1.7**, 
 
 | File | Contents |
 |---|---|
-| [Nem Keybinds - PvE.xlsx](Nem%20Keybinds%20-%20PvE.xlsx) | Dungeon and raid layouts for all 40 specs, Binds overview, and 114 quick-reference macros. |
-| [Nem Macros - PvE.xlsx](Nem%20Macros%20-%20PvE.xlsx) | Full PvE macro set with 441 entries across 13 class tabs and Shared Macros. |
-| [Nem Keybinds - PvP.xlsx](Nem%20Keybinds%20-%20PvP.xlsx) | PvP layouts for all 40 specs, Binds overview, and 29 quick-reference macros. |
-| [Nem Macros - PvP.xlsx](Nem%20Macros%20-%20PvP.xlsx) | Full PvP macro set with 524 entries across 13 class tabs and Shared Macros. |
+| [Nem Keybinds - PvE.xlsx](Nem%20Keybinds%20-%20PvE.xlsx) | Dungeon and raid layouts for all 40 specs, Binds overview, and 125 quick-reference macros. |
+| [Nem Macros - PvE.xlsx](Nem%20Macros%20-%20PvE.xlsx) | Full PvE macro set with 425 entries across 13 class tabs and Shared Macros. |
+| [Nem Keybinds - PvP.xlsx](Nem%20Keybinds%20-%20PvP.xlsx) | PvP layouts for all 40 specs, Binds overview, and 49 quick-reference macros. |
+| [Nem Macros - PvP.xlsx](Nem%20Macros%20-%20PvP.xlsx) | Full PvP macro set with 477 entries across 13 class tabs and Shared Macros. |
 
 ## Usage
 
@@ -61,7 +61,7 @@ These files are spreadsheet references for World of Warcraft Retail **12.1.7**, 
 ### Coverage and status
 
 - Rogue and Hunter are maintained by hand and played every season.
-- All 40 PvE and PvP specs were audited offline against live Mythic+, raid, and Solo Shuffle data (`u.gg`, `murlok.io`, Wago spell tables) on 2026-12-15 for patch 12.1.7. In-game testing across non-Rogue/Hunter classes is incomplete; corrections from class mains are welcome via [Issues](https://github.com/Nemreaper/Nem-WoW-Keybinds/issues).
+- All 40 PvE and PvP specs were audited offline against live Mythic+, raid, and Solo Shuffle data (`u.gg`, `murlok.io`, Wago spell tables) on 2026-12-17 for patch 12.1.7. In-game testing across non-Rogue/Hunter classes is incomplete; corrections from class mains are welcome via [Issues](https://github.com/Nemreaper/Nem-WoW-Keybinds/issues).
 
 ## More Nem projects
 
