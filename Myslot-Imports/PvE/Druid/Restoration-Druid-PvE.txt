@@ -1,4 +1,9 @@
-# Myslot
+# Myslot (https://myslot.net)
+# Wow Version: 12.1.7
+# Player: Nem - Restoration Druid (PvE)
+# Class: Druid
+# Specialization: Restoration
+# --------------------
 KlYEFmE4X4oKBggBEAMYeQoGCAIQAxh6CgYIAxADGHsKBggEEAMYfAoGCAUQ
 Axh9CgYIBhADGH4KBggHEAMYfwoHCAgQAxiAAQoHCAkQAxiBAQoHCAoQAxiB
 AQoHCAsQAxiCAQoHCAwQAxiDAQoGCBkQAxgBCgYIGhADGAIKBggbEAMYAwoG
@@ -190,4 +195,5 @@ W21vZDpzaGlmdCxzcGVjOjFdIUJlYXIgRm9ybTtbbW9kOnNoaWZ0LGtub3du
 OjYxMzM2XVN1cnZpdmFsIEluc3RpbmN0cztbbW9kOnNoaWZ0LGtub3duOjc0
 MF1UcmFucXVpbGl0eTtCYXJrc2tpbgovdXNlIFtub21vZDpzaGlmdF1IZWFs
 dGhzdG9uZRiSASIGMTM0NDAwcCo=
+# --------------------
 # END OF MYSLOT

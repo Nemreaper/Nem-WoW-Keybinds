@@ -1,4 +1,9 @@
-# Myslot
+# Myslot (https://myslot.net)
+# Wow Version: 12.1.7
+# Player: Nem - Protection Paladin (PvE)
+# Class: Paladin
+# Specialization: Protection
+# --------------------
 KlYEFmK6+mkKBggBEAMYeQoGCAIQAxh6CgYIAxADGHsKBggEEAMYfAoGCAUQ
 Axh9CgYIBhADGH4KCAgHEAEYwNILCggICBABGMDSCwoGCAkQAxh/CgYIChAD
 GH8KBwgLEAMYgAEKBwgMEAMYgQEKBggZEAMYAQoGCBoQAxgCCgYIGxADGAMK
@@ -147,4 +152,5 @@ O1trbm93bjo0MDM4NzZdRGl2aW5lIFByb3RlY3Rpb247V29yZCBvZiBHbG9y
 eQovdXNlIEhlYWx0aHN0b25lGI4BIgYxMzQ0MDAaRgoGSW1tdW5lEjEjc2hv
 d3Rvb2x0aXAKL3N0b3BjYXN0aW5nCi9jcXMKL3VzZSBEaXZpbmUgU2hpZWxk
 GI8BIgYxMzQ0MDBwKg==
+# --------------------
 # END OF MYSLOT

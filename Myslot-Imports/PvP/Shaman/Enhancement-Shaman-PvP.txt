@@ -1,4 +1,9 @@
-# Myslot
+# Myslot (https://myslot.net)
+# Wow Version: 12.1.7
+# Player: Nem - Enhancement Shaman (PvP)
+# Class: Shaman
+# Specialization: Enhancement
+# --------------------
 KlYEFiesJFIKBggBEAMYeQoGCAIQAxh6CgYIAxADGHsKBggEEAMYfAoGCAUQ
 Axh9CgYIBhADGH4KBggHEAMYfwoHCAgQAxiAAQoHCAkQAxiBAQoHCAoQAxiB
 AQoHCAsQAxiCAQoHCAwQAxiDAQoGCBkQAxgBCgYIGhADGAIKBggbEAMYAwoG
@@ -192,4 +197,5 @@ a25vd246MzA1NDgzXUxpZ2h0bmluZyBMYXNzbztbQGN1cnNvcixrbm93bjox
 OTIwNThdQ2FwYWNpdG9yIFRvdGVtO0VhcnRoYmluZCBUb3RlbRiSASIGMTM0
 NDAwGkIKBFdhbGwSLyNzaG93dG9vbHRpcAovdXNlIEFzdHJhbCBTaGlmdAov
 dXNlIEhlYWx0aHN0b25lGJMBIgYxMzQ0MDBwKg==
+# --------------------
 # END OF MYSLOT

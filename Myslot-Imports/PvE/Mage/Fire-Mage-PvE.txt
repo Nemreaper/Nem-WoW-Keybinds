@@ -1,4 +1,9 @@
-# Myslot
+# Myslot (https://myslot.net)
+# Wow Version: 12.1.7
+# Player: Nem - Fire Mage (PvE)
+# Class: Mage
+# Specialization: Fire
+# --------------------
 KlYEFslBo1AKBggBEAMYeQoGCAIQAxh6CgYIAxADGHsKBggEEAMYfAoGCAUQ
 Axh9CgYIBhADGH4KBwgHEAEYoQ8KBwgIEAEYoQ8KBggJEAMYfwoGCAoQAxh/
 CgcICxADGIABCgcIDBADGIEBCgYIGRADGAEKBggaEAMYAgoGCBsQAxgDCgYI
@@ -128,4 +133,5 @@ bm93bjo0MTQ2NThdSWNlIENvbGQ7SWNlIEJsb2NrCi9jYW5jZWxhdXJhIElj
 ZSBCbG9jawovc3RvcGNhc3RpbmcKL2NxcwovdXNlIEhlYWx0aHN0b25lCi91
 c2UgW2tub3duOjQxNDY1OF1JY2UgQ29sZDtJY2UgQmxvY2sYkAEiBjEzNDQw
 MHAq
+# --------------------
 # END OF MYSLOT

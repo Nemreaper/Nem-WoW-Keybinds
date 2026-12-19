@@ -1,4 +1,9 @@
-# Myslot
+# Myslot (https://myslot.net)
+# Wow Version: 12.1.7
+# Player: Nem - Shadow Priest (PvP)
+# Class: Priest
+# Specialization: Shadow
+# --------------------
 KlYEFlZiO4cKBggBEAMYeQoGCAIQAxh6CgYIAxADGHsKBggEEAMYfAoGCAUQ
 Axh9CgYIBhADGH4KBggHEAMYfwoHCAgQAxiAAQoHCAkQAxiBAQoHCAoQAxiB
 AQoHCAsQAxiCAQoHCAwQARi2dwoGCBkQAxgBCgYIGhADGAIKBggbEAMYAwoG
@@ -185,4 +190,5 @@ O1trbm93bjo0MjE0NTNdVWx0aW1hdGUgUGVuaXRlbmNlO1trbm93bjoyMTU5
 ODJdU3Bpcml0IG9mIFJlZGVtcHRpb247W2tub3duOjY0ODQzXURpdmluZSBI
 eW1uO1trbm93bjoxNTI4Nl1WYW1waXJpYyBFbWJyYWNlO0ZsYXNoIEhlYWwY
 kAEiBjEzNDQwMHAq
+# --------------------
 # END OF MYSLOT

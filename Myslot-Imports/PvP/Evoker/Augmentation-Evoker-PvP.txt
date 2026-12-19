@@ -1,4 +1,9 @@
-# Myslot
+# Myslot (https://myslot.net)
+# Wow Version: 12.1.7
+# Player: Nem - Augmentation Evoker (PvP)
+# Class: Evoker
+# Specialization: Augmentation
+# --------------------
 KlYEFhDM5RgKBggBEAMYeQoGCAIQAxh6CgYIAxADGHsKBggEEAMYfAoGCAUQ
 Axh9CgYIBhADGH4KBggHEAMYfwoHCAgQAxiAAQoHCAkQAxiBAQoHCAoQAxiB
 AQoHCAsQAxiCAQoHCAwQAxiDAQoGCBkQAxgBCgYIGhADGAIKBggbEAMYAwoG
@@ -184,4 +189,5 @@ W0Btb3VzZW92ZXIsaGVscCxrbm93bjozNjA4MjddW2tub3duOjM2MDgyN11C
 bGlzdGVyaW5nIFNjYWxlcztbQG1vdXNlb3ZlcixoZWxwLGtub3duOjM3MDY2
 NV1ba25vd246MzcwNjY1XVJlc2N1ZTtbQG1vdXNlb3ZlcixoZWxwXVtdRW1l
 cmFsZCBCbG9zc29tGJIBIgYxMzQ0MDBwKg==
+# --------------------
 # END OF MYSLOT

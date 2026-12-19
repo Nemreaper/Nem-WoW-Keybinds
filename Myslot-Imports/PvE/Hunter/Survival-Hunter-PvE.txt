@@ -1,4 +1,9 @@
-# Myslot
+# Myslot (https://myslot.net)
+# Wow Version: 12.1.7
+# Player: Nem - Survival Hunter (PvE)
+# Class: Hunter
+# Specialization: Survival
+# --------------------
 KlYEFv+r+SsKBggBEAMYeQoGCAIQAxh6CgYIAxADGHsKBggEEAMYfAoGCAUQ
 Axh9CgcIBhABGNYHCgYIBxADGH4KCAgIEAEYka8LCgYICRADGH8KBggKEAMY
 fwoHCAsQAxiAAQoICAwQARi7lgwKBggZEAMYAQoGCBoQAxgCCgYIGxADGAMK
@@ -109,4 +114,5 @@ bjo1MTE2XUNvbmN1c3NpdmUgU2hvdDtba25vd246MTk1NjQ1XVdpbmcgQ2xp
 cBiKASIGMTM0NDAwGk0KBFdhbGwSOiNzaG93dG9vbHRpcAovdXNlIFN1cnZp
 dmFsIG9mIHRoZSBGaXR0ZXN0Ci91c2UgSGVhbHRoc3RvbmUYiwEiBjEzNDQw
 MHAq
+# --------------------
 # END OF MYSLOT

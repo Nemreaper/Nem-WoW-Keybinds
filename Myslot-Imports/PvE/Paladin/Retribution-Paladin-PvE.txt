@@ -1,4 +1,9 @@
-# Myslot
+# Myslot (https://myslot.net)
+# Wow Version: 12.1.7
+# Player: Nem - Retribution Paladin (PvE)
+# Class: Paladin
+# Specialization: Retribution
+# --------------------
 KlYEFjdhL48KBggBEAMYeQoGCAIQAxh6CgYIAxADGHsKBggEEAMYfAoGCAUQ
 Axh9CgYIBhADGH4KCAgHEAEYwNILCggICBABGMDSCwoGCAkQAxh/CgYIChAD
 GH8KBwgLEAMYgAEKBwgMEAMYgQEKBggZEAMYAQoGCBoQAxgCCgYIGxADGAMK
@@ -141,4 +146,5 @@ ZW50IERlZmVuZGVyO1trbm93bjo0MDM4NzZdRGl2aW5lIFByb3RlY3Rpb247
 V29yZCBvZiBHbG9yeQovdXNlIEhlYWx0aHN0b25lGI0BIgYxMzQ0MDAaRgoG
 SW1tdW5lEjEjc2hvd3Rvb2x0aXAKL3N0b3BjYXN0aW5nCi9jcXMKL3VzZSBE
 aXZpbmUgU2hpZWxkGI4BIgYxMzQ0MDBwKg==
+# --------------------
 # END OF MYSLOT

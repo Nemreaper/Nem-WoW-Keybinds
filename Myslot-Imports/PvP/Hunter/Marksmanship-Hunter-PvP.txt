@@ -1,4 +1,9 @@
-# Myslot
+# Myslot (https://myslot.net)
+# Wow Version: 12.1.7
+# Player: Nem - Marksmanship Hunter (PvP)
+# Class: Hunter
+# Specialization: Marksmanship
+# --------------------
 KlYEFjM3ZM0KBggBEAMYeQoGCAIQAxh6CgYIAxADGHsKBggEEAMYfAoICAUQ
 ARitjQIKBwgGEAEY1gcKBggHEAMYfQoICAgQARiRrwsKBggJEAMYfgoGCAoQ
 Axh+CgYICxADGH8KCAgMEAEYu5YMCgYIGRADGAEKBggaEAMYAgoGCBsQAxgD
@@ -150,4 +155,5 @@ MTk1NjQ1XVdpbmcgQ2xpcBiLASIGMTM0NDAwGjoKBFN0b3ASJyNzaG93dG9v
 bHRpcAovdXNlIFtAY3Vyc29yXUJpbmRpbmcgU2hvdBiMASIGMTM0NDAwGk0K
 BFdhbGwSOiNzaG93dG9vbHRpcAovdXNlIFN1cnZpdmFsIG9mIHRoZSBGaXR0
 ZXN0Ci91c2UgSGVhbHRoc3RvbmUYjQEiBjEzNDQwMHAq
+# --------------------
 # END OF MYSLOT

@@ -1,4 +1,9 @@
-# Myslot
+# Myslot (https://myslot.net)
+# Wow Version: 12.1.7
+# Player: Nem - Frost Death Knight (PvE)
+# Class: Death Knight
+# Specialization: Frost
+# --------------------
 KlYEFub4R4EKBggBEAMYeQoGCAIQAxh6CgYIAxADGHsKBggEEAMYfAoGCAUQ
 Axh9CgYIBhADGH4KCAgHEAEYifkCCgYICBADGH8KBwgJEAMYgAEKBwgKEAMY
 gAEKBwgLEAMYgQEKCAgMEAEYj/8CCgYIGRADGAEKBggaEAMYAgoGCBsQAxgD
@@ -127,4 +132,5 @@ ZSBJY2Vib3VuZCBGb3J0aXR1ZGUKL3VzZSBIZWFsdGhzdG9uZRiQASIGMTM0
 NDAwGmAKBFBhY3QSTSNzaG93dG9vbHRpcAovdXNlIFtrbm93bjo0ODc0M11E
 ZWF0aCBQYWN0O1tAbW91c2VvdmVyLGhlbHBdW11BbnRpLU1hZ2ljIFNoZWxs
 GJEBIgYxMzQ0MDBwKg==
+# --------------------
 # END OF MYSLOT

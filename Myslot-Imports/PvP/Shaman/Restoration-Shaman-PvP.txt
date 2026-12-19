@@ -1,4 +1,9 @@
-# Myslot
+# Myslot (https://myslot.net)
+# Wow Version: 12.1.7
+# Player: Nem - Restoration Shaman (PvP)
+# Class: Shaman
+# Specialization: Restoration
+# --------------------
 KlYEFm8NBs4KBggBEAMYeQoGCAIQAxh6CgYIAxADGHsKBggEEAMYfAoGCAUQ
 Axh9CgYIBhADGH4KBggHEAMYfwoHCAgQAxiAAQoHCAkQAxiBAQoHCAoQAxiB
 AQoHCAsQAxiCAQoHCAwQAxiDAQoGCBkQAxgBCgYIGhADGAIKBggbEAMYAwoG
@@ -190,4 +195,5 @@ XUxpZ2h0bmluZyBMYXNzbztbQGN1cnNvcixrbm93bjoxOTIwNThdQ2FwYWNp
 dG9yIFRvdGVtO0VhcnRoYmluZCBUb3RlbRiSASIGMTM0NDAwGkIKBFdhbGwS
 LyNzaG93dG9vbHRpcAovdXNlIEFzdHJhbCBTaGlmdAovdXNlIEhlYWx0aHN0
 b25lGJMBIgYxMzQ0MDBwKg==
+# --------------------
 # END OF MYSLOT

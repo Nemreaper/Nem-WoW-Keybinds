@@ -1,4 +1,9 @@
-# Myslot
+# Myslot (https://myslot.net)
+# Wow Version: 12.1.7
+# Player: Nem - Protection Warrior (PvP)
+# Class: Warrior
+# Specialization: Protection
+# --------------------
 KlYEFtuEabIKBggBEAMYeQoGCAIQAxh6CgYIAxADGHsKBggEEAMYfAoGCAUQ
 Axh9CgYIBhADGH4KBggHEAMYfwoHCAgQAxiAAQoHCAkQAxiBAQoHCAoQAxiB
 AQoICAsQARjDkAEKCAgMEAEYtvkFCgYIGRADGAEKBggaEAMYAgoGCBsQAxgD
@@ -171,4 +176,5 @@ YnkgdGhlIFN3b3JkO1trbm93bjo4NzFdU2hpZWxkIFdhbGw7W2tub3duOjE4
 NDM2NF1FbnJhZ2VkIFJlZ2VuZXJhdGlvbjtba25vd246OTc0NjJdUmFsbHlp
 bmcgQ3J5O0RlZmVuc2l2ZSBTdGFuY2UKL3VzZSBJZ25vcmUgUGFpbgovdXNl
 IEhlYWx0aHN0b25lGJIBIgYxMzQ0MDBwKg==
+# --------------------
 # END OF MYSLOT

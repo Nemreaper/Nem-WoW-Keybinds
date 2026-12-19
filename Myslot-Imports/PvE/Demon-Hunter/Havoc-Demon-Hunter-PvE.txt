@@ -1,4 +1,9 @@
-# Myslot
+# Myslot (https://myslot.net)
+# Wow Version: 12.1.7
+# Player: Nem - Havoc Demon Hunter (PvE)
+# Class: Demon Hunter
+# Specialization: Havoc
+# --------------------
 KlYEFg9X42IKBggBEAMYeQoGCAIQAxh6CgYIAxADGHsKBggEEAMYfAoGCAUQ
 Axh9CgYIBhADGH4KBggHEAMYfwoICAgQARiJkQwKBwgJEAMYgAEKBwgKEAMY
 gAEKBwgLEAMYgQEKBwgMEAMYggEKBggZEAMYAQoGCBoQAxgCCgYIGxADGAMK
@@ -116,4 +121,5 @@ aWdpbCBvZiBNaXNlcnk7VGhyb3cgR2xhaXZlGIwBIgYxMzQ0MDAaiQEKBFN0
 b3ASdiNzaG93dG9vbHRpcAovdXNlIFtrbm93bjoxMjM0MTk1XVZvaWQgTm92
 YTtba25vd246MTc5MDU3XUNoYW9zIE5vdmE7W0BjdXJzb3Isa25vd246MjA3
 Njg0XVNpZ2lsIG9mIE1pc2VyeTtUaHJvdyBHbGFpdmUYjQEiBjEzNDQwMHAq
+# --------------------
 # END OF MYSLOT

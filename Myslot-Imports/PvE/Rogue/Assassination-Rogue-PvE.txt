@@ -1,4 +1,9 @@
-# Myslot
+# Myslot (https://myslot.net)
+# Wow Version: 12.1.7
+# Player: Nem - Assassination Rogue (PvE)
+# Class: Rogue
+# Specialization: Assassination
+# --------------------
 KlYEFu37TNIKBggBEAMYeQoGCAIQAxh6CgYIAxADGHsKBggEEAMYfAoGCAUQ
 Axh9CgYIBhADGH4KBggHEAMYfwoHCAgQAxiAAQoHCAkQAxiBAQoHCAoQAxiB
 AQoHCAsQAxiCAQoHCAwQARjADgoGCBkQAxgBCgYIGhADGAIKBggbEAMYAwoG
@@ -155,4 +160,5 @@ ZWFwIFNob3QKL3N0b3BtYWNybyBbQGZvY3VzLG5vZGVhZCxoYXJtXQovZm9j
 dXMgdGFyZ2V0Ci9jbGVhcnRhcmdldAovdGFyZ2V0ZW5lbXkKL3VzZSBDaGVh
 cCBTaG90Ci90YXIgZm9jdXMKL2NsZWFyZm9jdXMKL3N0YXJ0YXR0YWNrGJEB
 IgYxMzQ0MDBwKg==
+# --------------------
 # END OF MYSLOT

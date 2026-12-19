@@ -1,4 +1,9 @@
-# Myslot
+# Myslot (https://myslot.net)
+# Wow Version: 12.1.7
+# Player: Nem - Balance Druid (PvE)
+# Class: Druid
+# Specialization: Balance
+# --------------------
 KlYEFv0Yl88KBggBEAMYeQoGCAIQAxh6CgYIAxADGHsKBggEEAMYfAoGCAUQ
 Axh9CgYIBhADGH4KBggHEAMYfwoHCAgQAxiAAQoHCAkQAxiBAQoHCAoQAxiB
 AQoHCAsQAxiCAQoHCAwQAxiDAQoGCBkQAxgBCgYIGhADGAIKBggbEAMYAwoG
@@ -178,4 +183,5 @@ c2hvd3Rvb2x0aXAKL3VzZSBbQGZvY3VzLGhhcm0sbW9kOnNoaWZ0LGtub3du
 OjUyMTFdW2tub3duOjUyMTFdTWlnaHR5IEJhc2g7W2tub3duOjk5XUluY2Fw
 YWNpdGF0aW5nIFJvYXI7W2tub3duOjEzMjQ2OV1UeXBob29uO0VudGFuZ2xp
 bmcgUm9vdHMYkgEiBjEzNDQwMHAq
+# --------------------
 # END OF MYSLOT

@@ -1,4 +1,9 @@
-# Myslot
+# Myslot (https://myslot.net)
+# Wow Version: 12.1.7
+# Player: Nem - Discipline Priest (PvE)
+# Class: Priest
+# Specialization: Discipline
+# --------------------
 KlYEFllkwucKBggBEAMYeQoGCAIQAxh6CgYIAxADGHsKBggEEAMYfAoGCAUQ
 Axh9CgYIBhADGH4KBggHEAMYfwoHCAgQAxiAAQoHCAkQARiMSgoHCAoQARiM
 SgoHCAsQAxiBAQoICAwQARjN3BkKBggZEAMYAQoGCBoQAxgCCgYIGxADGAMK
@@ -148,4 +153,5 @@ W2tub3duOjQyMTQ1M11VbHRpbWF0ZSBQZW5pdGVuY2U7W2tub3duOjIxNTk4
 Ml1TcGlyaXQgb2YgUmVkZW1wdGlvbjtba25vd246NjQ4NDNdRGl2aW5lIEh5
 bW47W2tub3duOjE1Mjg2XVZhbXBpcmljIEVtYnJhY2U7Rmxhc2ggSGVhbBiN
 ASIGMTM0NDAwcCo=
+# --------------------
 # END OF MYSLOT

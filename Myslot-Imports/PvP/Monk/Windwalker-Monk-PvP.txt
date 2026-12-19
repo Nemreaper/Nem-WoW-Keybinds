@@ -1,4 +1,9 @@
-# Myslot
+# Myslot (https://myslot.net)
+# Wow Version: 12.1.7
+# Player: Nem - Windwalker Monk (PvP)
+# Class: Monk
+# Specialization: Windwalker
+# --------------------
 KlYEFp3b368KBggBEAMYeQoGCAIQAxh6CgYIAxADGHsKBggEEAMYfAoGCAUQ
 Axh9CgYIBhADGH4KBggHEAMYfwoHCAgQAxiAAQoHCAkQAxiBAQoHCAoQAxiB
 AQoHCAsQAxiCAQoICAwQARjmvAcKBggZEAMYAQoGCBoQAxgCCgYIGxADGAMK
@@ -174,4 +179,5 @@ bSxtb2Q6c2hpZnRdW11QYXJhbHlzaXMYjgEiBjEzNDQwMBpjCgRXYWxsElAj
 c2hvd3Rvb2x0aXAKL3VzZSBba25vd246MTE1MjAzXUZvcnRpZnlpbmcgQnJl
 dztbQHBsYXllcl1WaXZpZnkKL3VzZSBIZWFsdGhzdG9uZRiPASIGMTM0NDAw
 cCo=
+# --------------------
 # END OF MYSLOT

@@ -1,4 +1,9 @@
-# Myslot
+# Myslot (https://myslot.net)
+# Wow Version: 12.1.7
+# Player: Nem - Brewmaster Monk (PvP)
+# Class: Monk
+# Specialization: Brewmaster
+# --------------------
 KlYEFsAv6KEKBggBEAMYeQoGCAIQAxh6CgYIAxADGHsKBggEEAMYfAoGCAUQ
 Axh9CgYIBhADGH4KBggHEAMYfwoHCAgQAxiAAQoHCAkQAxiBAQoHCAoQAxiB
 AQoHCAsQAxiCAQoHCAwQAxiDAQoGCBkQAxgBCgYIGhADGAIKBggbEAMYAwoG
@@ -177,4 +182,5 @@ aXAKL3VzZSBba25vd246Mzg4NjE1XVJlc3RvcmFsO1trbm93bjoxMTUzMTBd
 UmV2aXZhbDtba25vd246MTE1Mzk5XUJsYWNrIE94IEJyZXc7W3NwZWM6MSxr
 bm93bjoxMTUyMDNdRm9ydGlmeWluZyBCcmV3O1tAcGxheWVyXVZpdmlmeRiR
 ASIGMTM0NDAwcCo=
+# --------------------
 # END OF MYSLOT

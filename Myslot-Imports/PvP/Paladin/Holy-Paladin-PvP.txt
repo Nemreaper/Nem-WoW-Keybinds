@@ -1,4 +1,9 @@
-# Myslot
+# Myslot (https://myslot.net)
+# Wow Version: 12.1.7
+# Player: Nem - Holy Paladin (PvP)
+# Class: Paladin
+# Specialization: Holy
+# --------------------
 KlYEFqRPRGMKBggBEAMYeQoGCAIQAxh6CgYIAxADGHsKBggEEAMYfAoGCAUQ
 Axh9CgYIBhADGH4KCAgHEAEYwNILCggICBABGMDSCwoGCAkQAxh/CgYIChAD
 GH8KBwgLEAMYgAEKBwgMEAMYgQEKBggZEAMYAQoGCBoQAxgCCgYIGxADGAMK
@@ -160,4 +165,5 @@ bjtba25vd246MzE4NTBdQXJkZW50IERlZmVuZGVyO1trbm93bjo0MDM4NzZd
 RGl2aW5lIFByb3RlY3Rpb247V29yZCBvZiBHbG9yeQovdXNlIEhlYWx0aHN0
 b25lGI4BIgYxMzQ0MDAaRgoGSW1tdW5lEjEjc2hvd3Rvb2x0aXAKL3N0b3Bj
 YXN0aW5nCi9jcXMKL3VzZSBEaXZpbmUgU2hpZWxkGI8BIgYxMzQ0MDBwKg==
+# --------------------
 # END OF MYSLOT

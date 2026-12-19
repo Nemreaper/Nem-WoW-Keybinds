@@ -1,4 +1,9 @@
-# Myslot
+# Myslot (https://myslot.net)
+# Wow Version: 12.1.7
+# Player: Nem - Mistweaver Monk (PvP)
+# Class: Monk
+# Specialization: Mistweaver
+# --------------------
 KlYEFhoqi10KBggBEAMYeQoGCAIQAxh6CgYIAxADGHsKBggEEAMYfAoGCAUQ
 Axh9CgYIBhADGH4KBggHEAMYfwoHCAgQAxiAAQoHCAkQAxiBAQoHCAoQAxiB
 AQoHCAsQAxiCAQoHCAwQAxiDAQoGCBkQAxgBCgYIGhADGAIKBggbEAMYAwoG
@@ -154,4 +159,5 @@ cm1dW2tub3duOjExNjA5NV1EaXNhYmxlO1tAZm9jdXMsaGFybSxtb2Q6c2hp
 ZnRdW11QYXJhbHlzaXMYjgEiBjEzNDQwMBpjCgRXYWxsElAjc2hvd3Rvb2x0
 aXAKL3VzZSBba25vd246MTE1MjAzXUZvcnRpZnlpbmcgQnJldztbQHBsYXll
 cl1WaXZpZnkKL3VzZSBIZWFsdGhzdG9uZRiPASIGMTM0NDAwcCo=
+# --------------------
 # END OF MYSLOT

@@ -1,4 +1,9 @@
-# Myslot
+# Myslot (https://myslot.net)
+# Wow Version: 12.1.7
+# Player: Nem - Outlaw Rogue (PvE)
+# Class: Rogue
+# Specialization: Outlaw
+# --------------------
 KlYEFl85JqQKBggBEAMYeQoGCAIQAxh6CgYIAxADGHsKBggEEAMYfAoGCAUQ
 Axh9CgYIBhADGH4KBggHEAMYfwoHCAgQAxiAAQoHCAkQAxiBAQoHCAoQAxiB
 AQoHCAsQAxiCAQoHCAwQARjADgoGCBkQAxgBCgYIGhADGAIKBggbEAMYAwoG
@@ -154,4 +159,5 @@ b2RlYWQsaGFybV1DaGVhcCBTaG90Ci9zdG9wbWFjcm8gW0Bmb2N1cyxub2Rl
 YWQsaGFybV0KL2ZvY3VzIHRhcmdldAovY2xlYXJ0YXJnZXQKL3RhcmdldGVu
 ZW15Ci91c2UgQ2hlYXAgU2hvdAovdGFyIGZvY3VzCi9jbGVhcmZvY3VzCi9z
 dGFydGF0dGFjaxiRASIGMTM0NDAwcCo=
+# --------------------
 # END OF MYSLOT

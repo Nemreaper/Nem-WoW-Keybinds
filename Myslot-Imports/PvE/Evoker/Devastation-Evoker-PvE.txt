@@ -1,4 +1,9 @@
-# Myslot
+# Myslot (https://myslot.net)
+# Wow Version: 12.1.7
+# Player: Nem - Devastation Evoker (PvE)
+# Class: Evoker
+# Specialization: Devastation
+# --------------------
 KlYEFoMwYZEKBggBEAMYeQoGCAIQAxh6CgYIAxADGHsKBggEEAMYfAoGCAUQ
 Axh9CgYIBhADGH4KBggHEAMYfwoHCAgQAxiAAQoHCAkQAxiBAQoHCAoQAxiB
 AQoHCAsQAxiCAQoHCAwQAxiDAQoGCBkQAxgBCgYIGhADGAIKBggbEAMYAwoG
@@ -155,4 +160,5 @@ NF1SZXdpbmQ7W0Btb3VzZW92ZXIsaGVscCxrbm93bjozNjA4MjddW2tub3du
 OjM2MDgyN11CbGlzdGVyaW5nIFNjYWxlcztbQG1vdXNlb3ZlcixoZWxwLGtu
 b3duOjM3MDY2NV1ba25vd246MzcwNjY1XVJlc2N1ZTtbQG1vdXNlb3Zlcixo
 ZWxwXVtdRW1lcmFsZCBCbG9zc29tGJIBIgYxMzQ0MDBwKg==
+# --------------------
 # END OF MYSLOT

@@ -1,4 +1,9 @@
-# Myslot
+# Myslot (https://myslot.net)
+# Wow Version: 12.1.7
+# Player: Nem - Arcane Mage (PvE)
+# Class: Mage
+# Specialization: Arcane
+# --------------------
 KlYEFtYuFq0KBggBEAMYeQoGCAIQAxh6CgYIAxADGHsKBggEEAMYfAoGCAUQ
 Axh9CgYIBhADGH4KBwgHEAEYoQ8KBwgIEAEYoQ8KBggJEAMYfwoGCAoQAxh/
 CgcICxADGIABCgcIDBADGIEBCgYIGRADGAEKBggaEAMYAgoGCBsQAxgDCgYI
@@ -126,4 +131,5 @@ MBqiAQoGSW1tdW5lEowBI3Nob3d0b29sdGlwIFtrbm93bjo0MTQ2NThdSWNl
 IENvbGQ7SWNlIEJsb2NrCi9jYW5jZWxhdXJhIEljZSBCbG9jawovc3RvcGNh
 c3RpbmcKL2NxcwovdXNlIEhlYWx0aHN0b25lCi91c2UgW2tub3duOjQxNDY1
 OF1JY2UgQ29sZDtJY2UgQmxvY2sYkAEiBjEzNDQwMHAq
+# --------------------
 # END OF MYSLOT

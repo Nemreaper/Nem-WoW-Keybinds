@@ -1,4 +1,9 @@
-# Myslot
+# Myslot (https://myslot.net)
+# Wow Version: 12.1.7
+# Player: Nem - Devourer Demon Hunter (PvP)
+# Class: Demon Hunter
+# Specialization: Devourer
+# --------------------
 KlYEFuzmvJkKBggBEAMYeQoGCAIQAxh6CgYIAxADGHsKBggEEAMYfAoGCAUQ
 Axh9CgYIBhADGH4KBggHEAMYfwoICAgQARiJkQwKBwgJEAMYgAEKBwgKEAMY
 gAEKBwgLEAMYgQEKBwgMEAMYggEKBggZEAMYAQoGCBoQAxgCCgYIGxADGAMK
@@ -141,4 +146,5 @@ TWlzZXJ5O1Rocm93IEdsYWl2ZRiMASIGMTM0NDAwGokBCgRTdG9wEnYjc2hv
 d3Rvb2x0aXAKL3VzZSBba25vd246MTIzNDE5NV1Wb2lkIE5vdmE7W2tub3du
 OjE3OTA1N11DaGFvcyBOb3ZhO1tAY3Vyc29yLGtub3duOjIwNzY4NF1TaWdp
 bCBvZiBNaXNlcnk7VGhyb3cgR2xhaXZlGI0BIgYxMzQ0MDBwKg==
+# --------------------
 # END OF MYSLOT

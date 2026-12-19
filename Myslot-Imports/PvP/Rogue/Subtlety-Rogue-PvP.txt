@@ -1,4 +1,9 @@
-# Myslot
+# Myslot (https://myslot.net)
+# Wow Version: 12.1.7
+# Player: Nem - Subtlety Rogue (PvP)
+# Class: Rogue
+# Specialization: Subtlety
+# --------------------
 KlYEFmCTqwgKBggBEAMYeQoGCAIQAxh6CgYIAxADGHsKBggEEAMYfAoICAUQ
 ARih1wwKBggGEAMYfQoGCAcQAxh+CgYICBADGH8KBwgJEAMYgAEKBwgKEAMY
 gAEKBwgLEAMYgQEKBwgMEAEYwA4KBggZEAMYAQoGCBoQAxgCCgYIGxADGAMK
@@ -158,4 +163,5 @@ bmNlOjIsa25vd246Njc3MF1zYXA7W21vZDpzaGlmdCxrbm93bjoxNzc2XVtr
 bm93bjoxNzc2XUdvdWdlO1trbm93bjo2NzcwXXNhcBiLASIGMTM0NDAwGkMK
 BFN0b3ASMCNzaG93dG9vbHRpcAovdXNlIFtAZm9jdXMsaGFybSxtb2Q6c2hp
 ZnRdW11CbGluZBiMASIGMTM0NDAwcCo=
+# --------------------
 # END OF MYSLOT

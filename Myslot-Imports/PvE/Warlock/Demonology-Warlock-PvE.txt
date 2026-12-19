@@ -1,4 +1,9 @@
-# Myslot
+# Myslot (https://myslot.net)
+# Wow Version: 12.1.7
+# Player: Nem - Demonology Warlock (PvE)
+# Class: Warlock
+# Specialization: Demonology
+# --------------------
 KlYEFqPJy+wKBggBEAMYeQoGCAIQAxh6CgYIAxADGHsKBggEEAMYfAoGCAUQ
 Axh9CgYIBhADGH4KBggHEAMYfwoHCAgQAxiAAQoHCAkQAxiBAQoHCAoQAxiB
 AQoHCAsQAxiCAQoICAwQARjFsgYKBggZEAMYAQoGCBoQAxgCCgYIGxADGAMK
@@ -161,4 +166,5 @@ Zm9jdXMsaGFybSxtb2Q6c2hpZnRdW0Btb3VzZW92ZXIsaGFybV1bXUN1cnNl
 IG9mIEV4aGF1c3Rpb24YkQEiBjEzNDQwMBpiCghTdG9wIFB2RRJLI3Nob3d0
 b29sdGlwCi91c2UgW0Bmb2N1cyxoYXJtLG5vZGVhZF1bQG1vdXNlb3Zlcixo
 YXJtLG5vZGVhZF1bXU1vcnRhbCBDb2lsGJIBIgYxMzQ0MDBwKg==
+# --------------------
 # END OF MYSLOT

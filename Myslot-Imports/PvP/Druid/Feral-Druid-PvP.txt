@@ -1,4 +1,9 @@
-# Myslot
+# Myslot (https://myslot.net)
+# Wow Version: 12.1.7
+# Player: Nem - Feral Druid (PvP)
+# Class: Druid
+# Specialization: Feral
+# --------------------
 KlYEFr28C/sKBggBEAMYeQoGCAIQAxh6CgYIAxADGHsKBggEEAMYfAoGCAUQ
 Axh9CgYIBhADGH4KBggHEAMYfwoHCAgQAxiAAQoHCAkQAxiBAQoHCAoQAxiB
 AQoHCAsQAxiCAQoHCAwQAxiDAQoGCBkQAxgBCgYIGhADGAIKBggbEAMYAwoG
@@ -194,4 +199,5 @@ pAEKBFN0b3ASkAEjc2hvd3Rvb2x0aXAKL3VzZSBbQGZvY3VzLGhhcm0sbW9k
 OnNoaWZ0LGtub3duOjUyMTFdW2tub3duOjUyMTFdTWlnaHR5IEJhc2g7W2tu
 b3duOjk5XUluY2FwYWNpdGF0aW5nIFJvYXI7W2tub3duOjEzMjQ2OV1UeXBo
 b29uO0VudGFuZ2xpbmcgUm9vdHMYkgEiBjEzNDQwMHAq
+# --------------------
 # END OF MYSLOT

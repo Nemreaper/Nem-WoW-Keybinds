@@ -1,4 +1,9 @@
-# Myslot
+# Myslot (https://myslot.net)
+# Wow Version: 12.1.7
+# Player: Nem - Guardian Druid (PvP)
+# Class: Druid
+# Specialization: Guardian
+# --------------------
 KlYEFlGH7I0KBggBEAMYeQoGCAIQAxh6CgYIAxADGHsKBggEEAMYfAoGCAUQ
 Axh9CgYIBhADGH4KBggHEAMYfwoHCAgQAxiAAQoHCAkQAxiBAQoHCAoQAxiB
 AQoHCAsQAxiCAQoHCAwQAxiDAQoGCBkQAxgBCgYIGhADGAIKBggbEAMYAwoG
@@ -198,4 +203,5 @@ b2x0aXAKL3VzZSBbbW9kOnNoaWZ0LHNwZWM6MV0hQmVhciBGb3JtO1ttb2Q6
 c2hpZnQsa25vd246NjEzMzZdU3Vydml2YWwgSW5zdGluY3RzO1ttb2Q6c2hp
 ZnQsa25vd246NzQwXVRyYW5xdWlsaXR5O0Jhcmtza2luCi91c2UgW25vbW9k
 OnNoaWZ0XUhlYWx0aHN0b25lGJMBIgYxMzQ0MDBwKg==
+# --------------------
 # END OF MYSLOT

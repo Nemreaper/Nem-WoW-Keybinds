@@ -1,4 +1,9 @@
-# Myslot
+# Myslot (https://myslot.net)
+# Wow Version: 12.1.7
+# Player: Nem - Affliction Warlock (PvP)
+# Class: Warlock
+# Specialization: Affliction
+# --------------------
 KlYEFmcjrdwKBggBEAMYeQoGCAIQAxh6CgYIAxADGHsKBggEEAMYfAoGCAUQ
 Axh9CgYIBhADGH4KBggHEAMYfwoHCAgQAxiAAQoHCAkQAxiBAQoHCAoQAxiB
 AQoHCAsQAxiCAQoICAwQARjFsgYKBggZEAMYAQoGCBoQAxgCCgYIGxADGAMK
@@ -189,4 +194,5 @@ EjYjc2hvd3Rvb2x0aXAKL3VzZSBbQGZvY3VzLGhhcm0sbW9kOnNoaWZ0XVtd
 TW9ydGFsIENvaWwYkgEiBjEzNDQwMBpXCgRXYWxsEkQjc2hvd3Rvb2x0aXAg
 RGFyayBQYWN0Ci91c2UgU291bGJ1cm4KL3VzZSBIZWFsdGhzdG9uZQovdXNl
 IERhcmsgUGFjdBiTASIGMTM0NDAwcCo=
+# --------------------
 # END OF MYSLOT

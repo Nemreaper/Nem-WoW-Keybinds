@@ -1,4 +1,9 @@
-# Myslot
+# Myslot (https://myslot.net)
+# Wow Version: 12.1.7
+# Player: Nem - Frost Mage (PvP)
+# Class: Mage
+# Specialization: Frost
+# --------------------
 KlYEFvw35twKBggBEAMYeQoGCAIQAxh6CgYIAxADGHsKBggEEAMYfAoGCAUQ
 Axh9CgYIBhADGH4KBwgHEAEYoQ8KBwgIEAEYoQ8KBggJEAMYfwoGCAoQAxh/
 CgcICxADGIABCgcIDBADGIEBCgYIGRADGAEKBggaEAMYAgoGCBsQAxgDCgYI
@@ -160,4 +165,5 @@ ASIGMTM0NDAwGqIBCgZJbW11bmUSjAEjc2hvd3Rvb2x0aXAgW2tub3duOjQx
 NDY1OF1JY2UgQ29sZDtJY2UgQmxvY2sKL2NhbmNlbGF1cmEgSWNlIEJsb2Nr
 Ci9zdG9wY2FzdGluZwovY3FzCi91c2UgSGVhbHRoc3RvbmUKL3VzZSBba25v
 d246NDE0NjU4XUljZSBDb2xkO0ljZSBCbG9jaxiQASIGMTM0NDAwcCo=
+# --------------------
 # END OF MYSLOT

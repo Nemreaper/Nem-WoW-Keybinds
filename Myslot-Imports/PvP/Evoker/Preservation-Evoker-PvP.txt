@@ -1,4 +1,9 @@
-# Myslot
+# Myslot (https://myslot.net)
+# Wow Version: 12.1.7
+# Player: Nem - Preservation Evoker (PvP)
+# Class: Evoker
+# Specialization: Preservation
+# --------------------
 KlYEFk0xcxcKBggBEAMYeQoGCAIQAxh6CgYIAxADGHsKBggEEAMYfAoGCAUQ
 Axh9CgYIBhADGH4KBggHEAMYfwoHCAgQAxiAAQoHCAkQAxiBAQoHCAoQAxiB
 AQoHCAsQAxiCAQoHCAwQAxiDAQoGCBkQAxgBCgYIGhADGAIKBggbEAMYAwoG
@@ -166,4 +171,5 @@ b3VzZW92ZXIsaGVscCxrbm93bjozNjA4MjddW2tub3duOjM2MDgyN11CbGlz
 dGVyaW5nIFNjYWxlcztbQG1vdXNlb3ZlcixoZWxwLGtub3duOjM3MDY2NV1b
 a25vd246MzcwNjY1XVJlc2N1ZTtbQG1vdXNlb3ZlcixoZWxwXVtdRW1lcmFs
 ZCBCbG9zc29tGJIBIgYxMzQ0MDBwKg==
+# --------------------
 # END OF MYSLOT

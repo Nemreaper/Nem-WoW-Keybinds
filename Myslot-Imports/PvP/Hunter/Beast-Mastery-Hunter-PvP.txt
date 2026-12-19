@@ -1,4 +1,9 @@
-# Myslot
+# Myslot (https://myslot.net)
+# Wow Version: 12.1.7
+# Player: Nem - Beast Mastery Hunter (PvP)
+# Class: Hunter
+# Specialization: Beast Mastery
+# --------------------
 KlYEFnWJpAoKBggBEAMYeQoGCAIQAxh6CggIAxABGK/nCwoICAQQARiv5wsK
 CAgFEAEYrY0CCgcIBhABGNYHCgYIBxADGHsKCAgIEAEYka8LCgYICRADGHwK
 BggKEAMYfAoGCAsQAxh9CggIDBABGLuWDAoGCBkQAxgBCgYIGhADGAIKBggb
@@ -138,4 +143,5 @@ OgoEU3RvcBInI3Nob3d0b29sdGlwCi91c2UgW0BjdXJzb3JdQmluZGluZyBT
 aG90GIcBIgYxMzQ0MDAaTQoEV2FsbBI6I3Nob3d0b29sdGlwCi91c2UgU3Vy
 dml2YWwgb2YgdGhlIEZpdHRlc3QKL3VzZSBIZWFsdGhzdG9uZRiIASIGMTM0
 NDAwcCo=
+# --------------------
 # END OF MYSLOT

@@ -1,4 +1,9 @@
-# Myslot
+# Myslot (https://myslot.net)
+# Wow Version: 12.1.7
+# Player: Nem - Blood Death Knight (PvE)
+# Class: Death Knight
+# Specialization: Blood
+# --------------------
 KlYEFpTWX4EKBggBEAMYeQoGCAIQAxh6CgYIAxADGHsKBggEEAMYfAoGCAUQ
 Axh9CgYIBhADGH4KCAgHEAEYifkCCgYICBADGH8KBwgJEAMYgAEKBwgKEAMY
 gAEKCAgLEAEYwa8DCggIDBABGI//AgoGCBkQAxgBCgYIGhADGAIKBggbEAMY
@@ -127,4 +132,5 @@ dXNlIEljZWJvdW5kIEZvcnRpdHVkZQovdXNlIEhlYWx0aHN0b25lGJABIgYx
 MzQ0MDAaYAoEUGFjdBJNI3Nob3d0b29sdGlwCi91c2UgW2tub3duOjQ4NzQz
 XURlYXRoIFBhY3Q7W0Btb3VzZW92ZXIsaGVscF1bXUFudGktTWFnaWMgU2hl
 bGwYkQEiBjEzNDQwMHAq
+# --------------------
 # END OF MYSLOT

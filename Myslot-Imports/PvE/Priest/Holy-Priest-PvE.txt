@@ -1,4 +1,9 @@
-# Myslot
+# Myslot (https://myslot.net)
+# Wow Version: 12.1.7
+# Player: Nem - Holy Priest (PvE)
+# Class: Priest
+# Specialization: Holy
+# --------------------
 KlYEFjBdcncKBggBEAMYeQoGCAIQAxh6CgYIAxADGHsKBggEEAMYfAoGCAUQ
 Axh9CgYIBhADGH4KBggHEAMYfwoHCAgQAxiAAQoHCAkQAxiBAQoHCAoQAxiB
 AQoHCAsQAxiCAQoICAwQARjL+gMKBggZEAMYAQoGCBoQAxgCCgYIGxADGAMK
@@ -152,4 +157,5 @@ d246NDIxNDUzXVVsdGltYXRlIFBlbml0ZW5jZTtba25vd246MjE1OTgyXVNw
 aXJpdCBvZiBSZWRlbXB0aW9uO1trbm93bjo2NDg0M11EaXZpbmUgSHltbjtb
 a25vd246MTUyODZdVmFtcGlyaWMgRW1icmFjZTtGbGFzaCBIZWFsGI4BIgYx
 MzQ0MDBwKg==
+# --------------------
 # END OF MYSLOT

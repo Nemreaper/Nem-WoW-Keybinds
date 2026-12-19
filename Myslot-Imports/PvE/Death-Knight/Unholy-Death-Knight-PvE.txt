@@ -1,4 +1,9 @@
-# Myslot
+# Myslot (https://myslot.net)
+# Wow Version: 12.1.7
+# Player: Nem - Unholy Death Knight (PvE)
+# Class: Death Knight
+# Specialization: Unholy
+# --------------------
 KlYEFvUiIBgKBggBEAMYeQoGCAIQAxh6CgYIAxADGHsKBggEEAMYfAoGCAUQ
 Axh9CgYIBhADGH4KCAgHEAEYifkCCgYICBADGH8KBwgJEAMYgAEKBwgKEAMY
 gAEKBwgLEAMYgQEKCAgMEAEYj/8CCgYIGRADGAEKBggaEAMYAgoGCBsQAxgD
@@ -129,4 +134,5 @@ NDQwMBpICgRXYWxsEjUjc2hvd3Rvb2x0aXAKL3VzZSBJY2Vib3VuZCBGb3J0
 aXR1ZGUKL3VzZSBIZWFsdGhzdG9uZRiQASIGMTM0NDAwGmAKBFBhY3QSTSNz
 aG93dG9vbHRpcAovdXNlIFtrbm93bjo0ODc0M11EZWF0aCBQYWN0O1tAbW91
 c2VvdmVyLGhlbHBdW11BbnRpLU1hZ2ljIFNoZWxsGJEBIgYxMzQ0MDBwKg==
+# --------------------
 # END OF MYSLOT
