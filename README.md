@@ -8,6 +8,19 @@ Consistent PvE and PvP keybind layouts, universal macros, and ready-to-import **
 
 *Every class shares one unified keybind skeleton so interrupts, defensives, movement, crowd control, burst cooldowns, and utility stay on the same muscle-memory keys across all 40 specs.*
 
+<details>
+<summary>In-game action bar examples (Hunter &amp; Rogue)</summary>
+
+![In-game Hunter action bars using the Nem WoW Keybinds layout](images/InGame-Hunter-Bars.jpg)
+
+*Marksmanship Hunter (`Nemranger`) showing the shared bar skeleton: `1`–`4` core attacks, `Shift+1`–`Shift+4` burst, `Q`/`E`/`R` cleave/execute/kick, `T`/`G`/`V` defensives, `F`/`C`/`Z`/`X` CC and mobility, and right-bar utility/arena macros.*
+
+![In-game Rogue action bars using the same Nem WoW Keybinds layout](images/InGame-Rogue-Bars.jpg)
+
+*Rogue (`Nemreaper`) using the exact same muscle-memory key placements across every bar slot.*
+
+</details>
+
 ## What is included
 
 Download the complete bundle from the [latest GitHub release](https://github.com/Nemreaper/Nem-WoW-Keybinds/releases/latest) (including `Nem-WoW-Keybinds-v2.0.0-Myslot-Imports.zip` and all four workbooks), or open any individual file below.
