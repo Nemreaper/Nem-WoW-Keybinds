@@ -9,15 +9,23 @@ Consistent PvE and PvP keybind layouts, universal macros, and ready-to-import **
 *Every class shares one unified keybind skeleton so interrupts, defensives, movement, crowd control, burst cooldowns, and utility stay on the same muscle-memory keys across all 40 specs.*
 
 <details>
-<summary>In-game action bar examples (Hunter &amp; Rogue)</summary>
+<summary>In-game action bar examples (Hunter, Mage, Rogue &amp; Warrior — PvE &amp; PvP)</summary>
 
-![In-game Hunter action bars using the Nem WoW Keybinds layout](images/InGame-Hunter-Bars.jpg)
+![Beast Mastery Hunter PvE action bars using the Nem WoW Keybinds layout](images/Beast-Mastery-Hunter-PvE.jpg)
 
-*Marksmanship Hunter (`Nemranger`) showing the shared bar skeleton: `1`–`4` core attacks, `Shift+1`–`Shift+4` burst, `Q`/`E`/`R` cleave/execute/kick, `T`/`G`/`V` defensives, `F`/`C`/`Z`/`X` CC and mobility, and right-bar utility/arena macros.*
+*Beast Mastery Hunter (PvE) showing the shared bar skeleton: `1`–`4` core attacks, `Shift+1`–`Shift+4` burst, `Q`/`E`/`R` cleave/execute/kick, `T`/`G`/`V` defensives, `F`/`C`/`Z`/`X` CC and mobility, and right-bar utility macros.*
 
-![In-game Rogue action bars using the same Nem WoW Keybinds layout](images/InGame-Rogue-Bars.jpg)
+![Frost Mage PvE action bars using the Nem WoW Keybinds layout](images/Frost-Mage-PvE.jpg)
 
-*Rogue (`Nemreaper`) using the exact same muscle-memory key placements across every bar slot.*
+*Frost Mage (PvE) using the same muscle-memory key placements across every bar slot.*
+
+![Subtlety Rogue PvP action bars using the Nem WoW Keybinds layout](images/Subtlety-Rogue-PvP.jpg)
+
+*Subtlety Rogue (PvP) with arena focus kicks, CC, and mobility mapped to the same core keys.*
+
+![Arms Warrior PvP action bars using the Nem WoW Keybinds layout](images/Arms-Warrior-PvP.jpg)
+
+*Arms Warrior (PvP) following the same cross-class skeleton for defensives, bursts, and PvP utility.*
 
 </details>
 
