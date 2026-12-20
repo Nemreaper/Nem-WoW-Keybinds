@@ -2,7 +2,7 @@
 
 Consistent PvE and PvP keybind layouts, universal macros, and ready-to-import **Myslot** profiles for all 13 World of Warcraft classes and 40 specs (Retail Midnight **12.1.7**, including Devourer Demon Hunter).
 
-[Download latest release (ZIP)](https://github.com/Nemreaper/Nem-WoW-Keybinds/releases/latest) · [Download PvE keybinds](https://raw.githubusercontent.com/Nemreaper/Nem-WoW-Keybinds/main/Nem%20Keybinds%20-%20PvE.xlsx) · [Download PvP keybinds](https://raw.githubusercontent.com/Nemreaper/Nem-WoW-Keybinds/main/Nem%20Keybinds%20-%20PvP.xlsx) · [Browse Myslot imports](Myslot-Imports) · [Nem's Nexus Discord](https://discord.gg/jCp23AmQ6P)
+[Download latest release (ZIP)](https://github.com/Nemreaper/Nem-WoW-Keybinds/releases/latest) · [Download PvE keybinds](https://raw.githubusercontent.com/Nemreaper/Nem-WoW-Keybinds/main/Nem%20Keybinds%20-%20PvE.xlsx) · [Download PvP keybinds](https://raw.githubusercontent.com/Nemreaper/Nem-WoW-Keybinds/main/Nem%20Keybinds%20-%20PvP.xlsx) · [Browse Myslot imports](Myslot-Imports) · [Browse spec screenshots](https://drive.google.com/drive/folders/14JRc3ZgdcD68cVxqBXTy6m64wAy1iuSp) · [Nem's Nexus Discord](https://discord.gg/jCp23AmQ6P)
 
 ![Nem WoW Keybinds cover showing the PvE and PvP keybind workbooks](images/cover.png)
 
@@ -20,6 +20,8 @@ Consistent PvE and PvP keybind layouts, universal macros, and ready-to-import **
 *Rogue (`Nemreaper`) using the exact same muscle-memory key placements across every bar slot.*
 
 </details>
+
+[Browse all spec screenshots (Google Drive gallery)](https://drive.google.com/drive/folders/14JRc3ZgdcD68cVxqBXTy6m64wAy1iuSp) — PvE and PvP in-game bar layouts organized by class (Hunter, Mage, Rogue, and Warrior live now, with remaining classes being added).
 
 ## What is included
 
