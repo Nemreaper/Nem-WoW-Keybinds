@@ -33,14 +33,14 @@ Consistent PvE and PvP keybind layouts, universal macros, and ready-to-import **
 
 ## What is included
 
-Download the complete bundle from the [latest GitHub release](https://github.com/Nemreaper/Nem-WoW-Keybinds/releases/latest) (including `Nem-WoW-Keybinds-v2.0.10-Myslot-Imports.zip` and all four workbooks), or open any individual file below.
+Download the complete bundle from the [latest GitHub release](https://github.com/Nemreaper/Nem-WoW-Keybinds/releases/latest) (including `Nem-WoW-Keybinds-v2.0.11-Myslot-Imports.zip` and all four workbooks), or open any individual file below.
 
 | File / Folder | Contents |
 |---|---|
 | [Nem Keybinds - PvE.xlsx](Nem%20Keybinds%20-%20PvE.xlsx) | Dungeon and raid keybind layouts for all 40 specs, Binds overview, and 174 quick-reference macros. |
-| [Nem Macros - PvE.xlsx](Nem%20Macros%20-%20PvE.xlsx) | Full PvE macro set with 423 entries across 13 class tabs and Shared Macros. |
+| [Nem Macros - PvE.xlsx](Nem%20Macros%20-%20PvE.xlsx) | Full PvE macro set with 417 entries across 13 class tabs and Shared Macros. |
 | [Nem Keybinds - PvP.xlsx](Nem%20Keybinds%20-%20PvP.xlsx) | PvP keybind layouts for all 40 specs, Binds overview, and 111 quick-reference macros. |
-| [Nem Macros - PvP.xlsx](Nem%20Macros%20-%20PvP.xlsx) | Full PvP macro set with 466 entries across 13 class tabs and Shared Macros. |
+| [Nem Macros - PvP.xlsx](Nem%20Macros%20-%20PvP.xlsx) | Full PvP macro set with 460 entries across 13 class tabs and Shared Macros. |
 | [Myslot-Imports/PvE/](Myslot-Imports/PvE) | 40 ready-to-import PvE Myslot profiles (one `.txt` per spec across all 13 classes). |
 | [Myslot-Imports/PvP/](Myslot-Imports/PvP) | 40 ready-to-import PvP Myslot profiles (one `.txt` per spec across all 13 classes). |
 
@@ -48,13 +48,14 @@ Download the complete bundle from the [latest GitHub release](https://github.com
 
 1. **Install Myslot:** Install the **Myslot** addon (from CurseForge or your addon manager) and log into the character and specialization you want to set up.
 2. **Back up your current bars and macros first:** Type `/myslot` in-game, click **Export**, and save your current profile string somewhere safe. Myslot clears empty slots on enabled action bars during import, so protect any unrelated bars in Myslot's import options and make sure you have free space in your General and Character macro tabs (each class stays within WoW's 30 Character macro limit per mode).
-3. **Grab your spec's `.txt` file:** Either browse [Myslot-Imports/PvE/](Myslot-Imports/PvE) or [Myslot-Imports/PvP/](Myslot-Imports/PvP) in this repository and open your spec's `.txt` file, or download `Nem-WoW-Keybinds-v2.0.10-Myslot-Imports.zip` from the [GitHub Releases](https://github.com/Nemreaper/Nem-WoW-Keybinds/releases/latest) page and extract it.
+3. **Grab your spec's `.txt` file:** Either browse [Myslot-Imports/PvE/](Myslot-Imports/PvE) or [Myslot-Imports/PvP/](Myslot-Imports/PvP) in this repository and open your spec's `.txt` file, or download `Nem-WoW-Keybinds-v2.0.11-Myslot-Imports.zip` from the [GitHub Releases](https://github.com/Nemreaper/Nem-WoW-Keybinds/releases/latest) page and extract it.
 4. **Paste and import:** Copy the entire text of your spec's `.txt` file, open `/myslot` in-game, paste it into the text box, and click **Import**.
 5. **Review your bars, keybinds, and macros:** Verify your action bars, class macros, and keybinds, then swap in your own consumables, racial, and trinkets.
 
 ### Important import notes
 
-- **`Shift+Y` (`zLeave`):** Every profile binds `Shift+Y` to `zLeave`, which runs `C_PartyInfo.LeaveParty(2)` and `C_PartyInfo.DelveTeleportOut()` for a one-key exit from dungeons, arenas, or delves. Rebind or remove `Shift+Y` if you do not want a quick-leave hotkey.
+- **`Shift+Y` (`zLeave`):** 11 classes (68 profiles) bind `Shift+Y` to `zLeave`, which runs `C_PartyInfo.LeaveParty(2)` and `C_PartyInfo.DelveTeleportOut()` for a one-key exit from dungeons, arenas, or delves (Shaman and Warlock opt into `Y`/`Shift+Y` buff/utility overflow instead). Rebind or remove `Shift+Y` if you do not want a quick-leave hotkey.
+- **Upgrading existing installs (Character macros / Warlock `Alt+B`):** On **Death Knight, Druid, Monk, Paladin, Shaman, and Warlock**, clear old Character macros before re-importing so renamed/new Character macros stay within WoW's 30-slot Character pool and do not spill into General; on **Warrior, Demon Hunter, and Evoker** (as well as Monk), delete legacy Character `Remove` (and legacy Global `Remove` / `Res`) so Myslot binds Global `Remove 1` / `Remove 2` cleanly. On Warlock, `Demon` (`B`) uses `Alt+B` for `Summon Sayaad`; unbind `Alt+B` from Friendly Nameplates (`FRIENDNAMEPLATES`) if bound so `[mod:alt]Summon Sayaad` fires cleanly.
 - **Consumables, Arena 1–3 macros, racials, and trinkets:** In **PvE** profiles, `F10` through `F12` hold a health potion, combat potion, and flask, and `Shift+F10` through `Shift+F12` hold Emergency Soul Link, weapon oil, and food (replace the sample items with your own). In **PvP** profiles, `F10` through `Shift+F12` (slots `31–36`) hold Arena 1–3 interrupt and CC macros instead. Replace the sample racial (`Ctrl+R`) and trinket (`Ctrl+T`) with your own in both modes.
 - **Switching between PvE and PvP:** Import the profile that matches the mode you are playing. PvE and PvP keep nearly identical core keybind placement while tailoring targeting macros, interrupts, and utility to each mode.
 
