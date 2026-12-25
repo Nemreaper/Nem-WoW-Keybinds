@@ -29,18 +29,18 @@ Consistent PvE and PvP keybind layouts, universal macros, and ready-to-import **
 
 </details>
 
-[Browse all spec screenshots](SCREENSHOTS.md) — PvE and PvP in-game bar layouts organized by class (Hunter, Mage, Rogue, and Warrior live now, with remaining classes being added).
+[Browse all spec screenshots](SCREENSHOTS.md) — 50 PvE and PvP in-game action bar screenshots across 8 classes (Druid, Hunter, Mage, Paladin, Priest, Rogue, Warlock, and Warrior). Because Hunter and Rogue are the two actively played Retail classes, community screenshots for Death Knight, Demon Hunter, Evoker, Monk, and Shaman are welcome via [GitHub Issues](https://github.com/Nemreaper/Nem-WoW-Keybinds/issues) or [Nem's Nexus Discord](https://discord.gg/jCp23AmQ6P).
 
 ## What is included
 
-Download the complete bundle from the [latest GitHub release](https://github.com/Nemreaper/Nem-WoW-Keybinds/releases/latest) (including `Nem-WoW-Keybinds-v2.0.8-Myslot-Imports.zip` and all four workbooks), or open any individual file below.
+Download the complete bundle from the [latest GitHub release](https://github.com/Nemreaper/Nem-WoW-Keybinds/releases/latest) (including `Nem-WoW-Keybinds-v2.0.9-Myslot-Imports.zip` and all four workbooks), or open any individual file below.
 
 | File / Folder | Contents |
 |---|---|
-| [Nem Keybinds - PvE.xlsx](Nem%20Keybinds%20-%20PvE.xlsx) | Dungeon and raid keybind layouts for all 40 specs, Binds overview, and 132 quick-reference macros. |
-| [Nem Macros - PvE.xlsx](Nem%20Macros%20-%20PvE.xlsx) | Full PvE macro set with 427 entries across 13 class tabs and Shared Macros. |
-| [Nem Keybinds - PvP.xlsx](Nem%20Keybinds%20-%20PvP.xlsx) | PvP keybind layouts for all 40 specs, Binds overview, and 56 quick-reference macros. |
-| [Nem Macros - PvP.xlsx](Nem%20Macros%20-%20PvP.xlsx) | Full PvP macro set with 473 entries across 13 class tabs and Shared Macros. |
+| [Nem Keybinds - PvE.xlsx](Nem%20Keybinds%20-%20PvE.xlsx) | Dungeon and raid keybind layouts for all 40 specs, Binds overview, and 174 quick-reference macros. |
+| [Nem Macros - PvE.xlsx](Nem%20Macros%20-%20PvE.xlsx) | Full PvE macro set with 424 entries across 13 class tabs and Shared Macros. |
+| [Nem Keybinds - PvP.xlsx](Nem%20Keybinds%20-%20PvP.xlsx) | PvP keybind layouts for all 40 specs, Binds overview, and 111 quick-reference macros. |
+| [Nem Macros - PvP.xlsx](Nem%20Macros%20-%20PvP.xlsx) | Full PvP macro set with 468 entries across 13 class tabs and Shared Macros. |
 | [Myslot-Imports/PvE/](Myslot-Imports/PvE) | 40 ready-to-import PvE Myslot profiles (one `.txt` per spec across all 13 classes). |
 | [Myslot-Imports/PvP/](Myslot-Imports/PvP) | 40 ready-to-import PvP Myslot profiles (one `.txt` per spec across all 13 classes). |
 
@@ -48,7 +48,7 @@ Download the complete bundle from the [latest GitHub release](https://github.com
 
 1. **Install Myslot:** Install the **Myslot** addon (from CurseForge or your addon manager) and log into the character and specialization you want to set up.
 2. **Back up your current bars and macros first:** Type `/myslot` in-game, click **Export**, and save your current profile string somewhere safe. Myslot clears empty slots on enabled action bars during import, so protect any unrelated bars in Myslot's import options and make sure you have free space in your General and Character macro tabs (each class stays within WoW's 30 Character macro limit per mode).
-3. **Grab your spec's `.txt` file:** Either browse [Myslot-Imports/PvE/](Myslot-Imports/PvE) or [Myslot-Imports/PvP/](Myslot-Imports/PvP) in this repository and open your spec's `.txt` file, or download `Nem-WoW-Keybinds-v2.0.8-Myslot-Imports.zip` from the [GitHub Releases](https://github.com/Nemreaper/Nem-WoW-Keybinds/releases/latest) page and extract it.
+3. **Grab your spec's `.txt` file:** Either browse [Myslot-Imports/PvE/](Myslot-Imports/PvE) or [Myslot-Imports/PvP/](Myslot-Imports/PvP) in this repository and open your spec's `.txt` file, or download `Nem-WoW-Keybinds-v2.0.9-Myslot-Imports.zip` from the [GitHub Releases](https://github.com/Nemreaper/Nem-WoW-Keybinds/releases/latest) page and extract it.
 4. **Paste and import:** Copy the entire text of your spec's `.txt` file, open `/myslot` in-game, paste it into the text box, and click **Import**.
 5. **Review your bars, keybinds, and macros:** Verify your action bars, class macros, and keybinds, then swap in your own consumables, racial, and trinkets.
 
@@ -98,7 +98,7 @@ Download the complete bundle from the [latest GitHub release](https://github.com
 - [Nem: DPS Alerts](https://github.com/Nemreaper/NemDpsAlerts) · [Nem: Tank Alerts](https://github.com/Nemreaper/NemTankAlerts) · [Nem: Healer Alerts](https://github.com/Nemreaper/NemHealerAlerts) · [Nem: Pet Alerts](https://github.com/Nemreaper/NemPetAlerts) · [Nem: UI Swap](https://github.com/Nemreaper/NemUISwap)
 
 **WoW Tools & Guides:**
-- [Nem WoW Keybinds](https://github.com/Nemreaper/Nem-WoW-Keybinds) · [Nem Sim Coach](https://github.com/Nemreaper/Nem-Sim-Coach) · [Nem PvP Coach](https://github.com/Nemreaper/Nem-PvP-Coach) · [Nem: Blitz Caller](https://github.com/Nemreaper/Nem-Blitz-Caller)
+- [Nem WoW Keybinds](https://github.com/Nemreaper/Nem-WoW-Keybinds) · [Nem WoW Forever Keybinds](https://github.com/Nemreaper/Nem-WoW-Forever-Keybinds) · [Nem Sim Coach](https://github.com/Nemreaper/Nem-Sim-Coach) · [Nem PvP Coach](https://github.com/Nemreaper/Nem-PvP-Coach) · [Nem: Blitz Caller](https://github.com/Nemreaper/Nem-Blitz-Caller)
 
 **Editor Themes & Orca Plugins:**
 - [Nem Obsidian for Orca](https://github.com/Nemreaper/Nem-Obsidian-Orca) · [Nem Obsidian for VS Code](https://github.com/Nemreaper/Nem-Obsidian-VSCode) · [Nem Voice for Orca](https://github.com/Nemreaper/Nem-Orca-Voice-Plugin)
