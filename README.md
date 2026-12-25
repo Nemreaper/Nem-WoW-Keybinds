@@ -55,7 +55,7 @@ Download the complete bundle from the [latest GitHub release](https://github.com
 ### Important import notes
 
 - **`Shift+Y` (`zLeave`):** Every profile binds `Shift+Y` to `zLeave`, which runs `C_PartyInfo.LeaveParty(2)` and `C_PartyInfo.DelveTeleportOut()` for a one-key exit from dungeons, arenas, or delves. Rebind or remove `Shift+Y` if you do not want a quick-leave hotkey.
-- **Consumables, racials, and trinkets:** `F10` through `F12` hold a health potion, combat potion, and flask; `Shift+F10` through `Shift+F12` hold Emergency Soul Link, weapon oil, and food. Replace the sample items, racial (`Ctrl+R`), and trinket (`Ctrl+T`) with your own.
+- **Consumables, Arena 1–3 macros, racials, and trinkets:** In **PvE** profiles, `F10` through `F12` hold a health potion, combat potion, and flask, and `Shift+F10` through `Shift+F12` hold Emergency Soul Link, weapon oil, and food (replace the sample items with your own). In **PvP** profiles, `F10` through `Shift+F12` (slots `31–36`) hold Arena 1–3 interrupt and CC macros instead. Replace the sample racial (`Ctrl+R`) and trinket (`Ctrl+T`) with your own in both modes.
 - **Switching between PvE and PvP:** Import the profile that matches the mode you are playing. PvE and PvP keep nearly identical core keybind placement while tailoring targeting macros, interrupts, and utility to each mode.
 
 ## Browse Myslot profiles by class
