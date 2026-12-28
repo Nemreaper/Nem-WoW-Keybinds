@@ -2,7 +2,71 @@
 
 In-game PvE and PvP action bar layouts for **Nem WoW Keybinds**, organized by class. [Back to README](README.md).
 
-[Druid](#druid) · [Hunter](#hunter) · [Mage](#mage) · [Paladin](#paladin) · [Priest](#priest) · [Rogue](#rogue) · [Warlock](#warlock) · [Warrior](#warrior)
+[Death Knight](#death-knight) · [Demon Hunter](#demon-hunter) · [Druid](#druid) · [Evoker](#evoker) · [Hunter](#hunter) · [Mage](#mage) · [Monk](#monk) · [Paladin](#paladin) · [Priest](#priest) · [Rogue](#rogue) · [Shaman](#shaman) · [Warlock](#warlock) · [Warrior](#warrior)
+
+## Death Knight
+
+### Blood Death Knight
+
+**PvE**
+
+![Blood Death Knight PvE action bars](images/Screenshots/Death-Knight/Blood-Death-Knight-PvE.webp)
+
+**PvP**
+
+![Blood Death Knight PvP action bars](images/Screenshots/Death-Knight/Blood-Death-Knight-PvP.webp)
+
+### Frost Death Knight
+
+**PvE**
+
+![Frost Death Knight PvE action bars](images/Screenshots/Death-Knight/Frost-Death-Knight-PvE.webp)
+
+**PvP**
+
+![Frost Death Knight PvP action bars](images/Screenshots/Death-Knight/Frost-Death-Knight-PvP.webp)
+
+### Unholy Death Knight
+
+**PvE**
+
+![Unholy Death Knight PvE action bars](images/Screenshots/Death-Knight/Unholy-Death-Knight-PvE.webp)
+
+**PvP**
+
+![Unholy Death Knight PvP action bars](images/Screenshots/Death-Knight/Unholy-Death-Knight-PvP.webp)
+
+## Demon Hunter
+
+### Devourer Demon Hunter
+
+**PvE**
+
+![Devourer Demon Hunter PvE action bars](images/Screenshots/Demon-Hunter/Devourer-Demon-Hunter-PvE.webp)
+
+**PvP**
+
+![Devourer Demon Hunter PvP action bars](images/Screenshots/Demon-Hunter/Devourer-Demon-Hunter-PvP.webp)
+
+### Havoc Demon Hunter
+
+**PvE**
+
+![Havoc Demon Hunter PvE action bars](images/Screenshots/Demon-Hunter/Havoc-Demon-Hunter-PvE.webp)
+
+**PvP**
+
+![Havoc Demon Hunter PvP action bars](images/Screenshots/Demon-Hunter/Havoc-Demon-Hunter-PvP.webp)
+
+### Vengeance Demon Hunter
+
+**PvE**
+
+![Vengeance Demon Hunter PvE action bars](images/Screenshots/Demon-Hunter/Vengeance-Demon-Hunter-PvE.webp)
+
+**PvP**
+
+![Vengeance Demon Hunter PvP action bars](images/Screenshots/Demon-Hunter/Vengeance-Demon-Hunter-PvP.webp)
 
 ## Druid
 
@@ -45,6 +109,38 @@ In-game PvE and PvP action bar layouts for **Nem WoW Keybinds**, organized by cl
 **PvP**
 
 ![Restoration Druid PvP action bars](images/Screenshots/Druid/Restoration-Druid-PvP.webp)
+
+## Evoker
+
+### Augmentation Evoker
+
+**PvE**
+
+![Augmentation Evoker PvE action bars](images/Screenshots/Evoker/Augmentation-Evoker-PvE.webp)
+
+**PvP**
+
+![Augmentation Evoker PvP action bars](images/Screenshots/Evoker/Augmentation-Evoker-PvP.webp)
+
+### Devastation Evoker
+
+**PvE**
+
+![Devastation Evoker PvE action bars](images/Screenshots/Evoker/Devastation-Evoker-PvE.webp)
+
+**PvP**
+
+![Devastation Evoker PvP action bars](images/Screenshots/Evoker/Devastation-Evoker-PvP.webp)
+
+### Preservation Evoker
+
+**PvE**
+
+![Preservation Evoker PvE action bars](images/Screenshots/Evoker/Preservation-Evoker-PvE.webp)
+
+**PvP**
+
+![Preservation Evoker PvP action bars](images/Screenshots/Evoker/Preservation-Evoker-PvP.webp)
 
 ## Hunter
 
@@ -109,6 +205,38 @@ In-game PvE and PvP action bar layouts for **Nem WoW Keybinds**, organized by cl
 **PvP**
 
 ![Frost Mage PvP action bars](images/Screenshots/Mage/Frost-Mage-PvP.webp)
+
+## Monk
+
+### Brewmaster Monk
+
+**PvE**
+
+![Brewmaster Monk PvE action bars](images/Screenshots/Monk/Brewmaster-Monk-PvE.webp)
+
+**PvP**
+
+![Brewmaster Monk PvP action bars](images/Screenshots/Monk/Brewmaster-Monk-PvP.webp)
+
+### Mistweaver Monk
+
+**PvE**
+
+![Mistweaver Monk PvE action bars](images/Screenshots/Monk/Mistweaver-Monk-PvE.webp)
+
+**PvP**
+
+![Mistweaver Monk PvP action bars](images/Screenshots/Monk/Mistweaver-Monk-PvP.webp)
+
+### Windwalker Monk
+
+**PvE**
+
+![Windwalker Monk PvE action bars](images/Screenshots/Monk/Windwalker-Monk-PvE.webp)
+
+**PvP**
+
+![Windwalker Monk PvP action bars](images/Screenshots/Monk/Windwalker-Monk-PvP.webp)
 
 ## Paladin
 
@@ -205,6 +333,38 @@ In-game PvE and PvP action bar layouts for **Nem WoW Keybinds**, organized by cl
 **PvP**
 
 ![Subtlety Rogue PvP action bars](images/Screenshots/Rogue/Subtlety-Rogue-PvP.webp)
+
+## Shaman
+
+### Elemental Shaman
+
+**PvE**
+
+![Elemental Shaman PvE action bars](images/Screenshots/Shaman/Elemental-Shaman-PvE.webp)
+
+**PvP**
+
+![Elemental Shaman PvP action bars](images/Screenshots/Shaman/Elemental-Shaman-PvP.webp)
+
+### Enhancement Shaman
+
+**PvE**
+
+![Enhancement Shaman PvE action bars](images/Screenshots/Shaman/Enhancement-Shaman-PvE.webp)
+
+**PvP**
+
+![Enhancement Shaman PvP action bars](images/Screenshots/Shaman/Enhancement-Shaman-PvP.webp)
+
+### Restoration Shaman
+
+**PvE**
+
+![Restoration Shaman PvE action bars](images/Screenshots/Shaman/Restoration-Shaman-PvE.webp)
+
+**PvP**
+
+![Restoration Shaman PvP action bars](images/Screenshots/Shaman/Restoration-Shaman-PvP.webp)
 
 ## Warlock
 
